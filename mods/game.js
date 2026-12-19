@@ -25,10 +25,10 @@ export const game = {
   welcome: "Welcome to the arena! Press L to see your locks.",
 
   // Main colour: titles, buttons and your blaster's info.
-  accent: "#2ee6ff",
+  accent: "#8FD3FF",
 
   // Second colour: warnings and NOT YET messages.
-  accent2: "#ff4fd8",
+  accent2: "#F0892A",
 
   // Colour for good news, like "Unlocked".
   good: "#7dff8a",
