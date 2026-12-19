@@ -40,4 +40,12 @@ export const online = {
 //  another player. Tell ChatGPT your rule in words: "two tags in
 //  a row give a bonus tag", "heal 20 after each tag"…
 export function onTag(match, api) {
+  // Rule 1: heal 20 after each tag
+  api.heal(20);
+
+  // Rule 2: two tags in a row give a bonus tag
+  if (match.streak >= 2 && match.streak % 2 === 0) {
+    match.bonus(1);
+    api.say("BONUS TAG!");
+  }
 }
