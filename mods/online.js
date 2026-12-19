@@ -33,7 +33,7 @@ export const online = {
   sendRate: 20,
   tagsToWin: 6,
   maxPlayers: 4,
-  reason: "because i have to",
+  reason: "because i have to test it",
 };
 
 // MATCH RULE · CODE · Runs on your screen each time you tag out
