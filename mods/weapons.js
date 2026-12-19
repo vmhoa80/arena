@@ -30,7 +30,7 @@ export const armory = {
   damage: 30,
   rpm: 600,
   magSize: 30,
-  reason: "",
+  reason: "because i dont have a choice",
 };
 
 // STEP 2 · Your own blaster, on key 4.
