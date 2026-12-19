@@ -27,13 +27,13 @@
 // =============================================================
 
 export const online = {
-  nickname: "",
+  nickname: "stupidLobby",
   color: "#2ee6ff",
-  codeLength: 0,
-  sendRate: 0,
-  tagsToWin: 0,
+  codeLength: 6,
+  sendRate: 20,
+  tagsToWin: 6,
   maxPlayers: 4,
-  reason: "",
+  reason: "because i have to",
 };
 
 // MATCH RULE · CODE · Runs on your screen each time you tag out
