@@ -38,13 +38,13 @@ export const armory = {
 //  glow = the colour of its lasers, like "#00ffcc"
 //  Same number ranges and the same DPS rule as STEP 1.
 export const myBlaster = {
-  name: "",
+  name: "Stupid blaster",
   base: "smg",
-  damage: 0,
-  rpm: 0,
-  magSize: 0,
-  glow: "#ffffff",
-  reason: "",
+  damage: 50,
+  rpm: 400,
+  magSize: 30,
+  glow: "#00ffcc",
+  reason: "I want one strong shot so every hit counts",
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
