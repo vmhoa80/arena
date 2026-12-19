@@ -18,11 +18,11 @@
 export const game = {
   // The name of your game. It shows on screen and in your
   // GAME: proof line. 2 to 24 letters.
-  name: "Willaim Arena",
+  name: "William Arena",
 
   // The first message players read when the game starts.
   // Up to 80 letters.
-  welcome: "Welcome to the arena! Press L to see your locks.",
+  welcome: "Welcome to Wiliam's arena! Press L to see your locks.",
 
   // Main colour: titles, buttons and your blaster's info.
   accent: "#8FD3FF",
